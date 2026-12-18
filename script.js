@@ -11,7 +11,7 @@ function guessTheNumber(){
     
     
     if(numberToGuess== enteredNumber.value){
-        headline.innerHTML='congratulation have guessed it right, you won😎🥳🎉';
+        headline.innerHTML='congratulation you have guessed it right, you won😎🥳🎉';
         const jsConfetti = new JSConfetti();
 
         jsConfetti.addConfetti();
